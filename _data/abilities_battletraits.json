@@ -68,5 +68,75 @@
         "cost": "triple",
         "description": "Pick a point on the battlefield within 12\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate 1 damage point to all enemy fighters within 4” of the selected point.",
         "runemarks": ["terrifying"]
+    },
+    {
+        "name": "Uninspiring Presence",
+        "warband": "Sons of Behemat",
+        "cost": "passive",
+        "description": "The Behemati only listen to those that are bigger than them. A Sons of Behemat warband may not include fighters with the Hero or Ally runemark. When creating your warband, one fighter without the Hero or Beast Runemark must be chosen as the warband leader (representing perhaps the marginally biggest, loudest, or only Gargant in your warband that cares about such matters). This fighter may gain Heroic Traits in narrative play as if it had the Hero Runemark.",
+        "runemarks": []
+    },
+    {
+        "name": "Longshanks",
+        "warband": "Sons of Behemat",
+        "cost": "battletrait",
+        "description": "Once per battle round, one fighter in this warband with the Brute runemark may ignore enemy fighters and terrain when making a move action.",
+        "runemarks": []
+    },
+    {
+        "name": "Monstrous Reach",
+        "warband": "Sons of Behemat",
+        "cost": "double",
+        "description": "Until the end of this monster’s activation, do not count the vertical distance when measuring the range for attack actions made by this fighter.",
+        "runemarks": ["brute"]
+    },
+    {
+        "name": "Bet I can...",
+        "warband": "Sons of Behemat",
+        "cost": "double",
+        "description": "A fighter can use this ability only if they are within 6″ of a visible friendly fighter with the Brute runemark. Until the end of this fighter’s activation, add 2 to the attacks characteristic of attack actions made by this fighter.",
+        "runemarks": ["brute", "bulwark"]
+    },
+    {
+        "name": "Mightier makes Rightier",
+        "warband": "Sons of Behemat",
+        "cost": "double",
+        "description": "Until the end of the battle round, this fighter counts as 2 additional fighters when determining which player controls an objective.",
+        "runemarks": ["brute"]
+    },
+    {
+        "name": "Argy Bargy",
+        "warband": "Sons of Behemat",
+        "cost": "triple",
+        "description": "This fighter may ignore enemy fighters when making it’s next move action. It must not end it’s move action on an enemy fighter as usual. If this model passes over any enemy fighters during this move action, allocate a number of damage points to each fighter equal to half the value of this ability (rounding up).",
+        "runemarks": ["brute"]
+    },
+    {
+        "name": "Drop, Toss or Roll",
+        "warband": "Sons of Behemat",
+        "cost": "triple",
+        "description": "Choose one of the following effects: <br>– Drop: The next ranged attack action made by this fighter has no minimum range.<br>– Toss: The next ranged attack action made by this fighter ignores cover.<br>– Roll: For the next ranged attack action made by this fighter this battle round, draw a straight line 1mm wide between the centre of this fighter’s base and the centre of the target fighter’s base. All fighters whose base touches that line take damage points equal to half the value of this ability (rounded up).",
+        "runemarks": ["brute", "trapper"]
+    },
+    {
+        "name": "Hoggin Da Fun",
+        "warband": "Sons of Behemat",
+        "cost": "triple",
+        "description": "A fighter can use this ability only if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus attack action.",
+        "runemarks": ["brute", "warrior"]
+    },
+    {
+        "name": "Wellspring of Life Energy",
+        "warband": "Sons of Behemat",
+        "cost": "triple",
+        "description": "Remove a number of damage points allocated to this fighter equal to the value of the ability. Remove a number of damage points allocated to friendly fighters within 3″ of this fighter equal to half the value of this ability (rounded up).",
+        "runemarks": ["beast"]
+    },
+    {
+        "name": "Vicious 'Eadbutt",
+        "warband": "Sons of Behemat",
+        "cost": "triple",
+        "description": "Pick a visible enemy fighter within 1″ of this fighter and roll a number of dice equal to the value of this ability. For each roll of 3+, allocate a number of damage points to that fighter equal to the value of this ability.",
+        "runemarks": ["brute"]
     }
 ]
